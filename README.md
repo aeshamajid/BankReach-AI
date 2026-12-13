@@ -234,3 +234,36 @@ debugging, experiment design, interpretation,
 and documentation. Team members are responsible
 for executing, verifying, understanding, and
 explaining the submitted work.
+
+## Automated Testing
+
+Run the automated test suite using:
+
+```bash
+python -m pytest tests/test_core.py -v
+```
+
+The project currently includes 28 automated tests covering data splitting, preprocessing, KNN correctness, leakage prevention, and cross-validation.
+
+**Test result:** 28/28 passed.
+
+## Reproducibility Verification
+
+The implementation was verified using an independent repository copy and a newly created Python virtual environment.
+
+Verification results:
+
+- All required dependencies installed successfully.
+- No broken dependencies detected.
+- Dataset downloaded and split successfully.
+- Training and testing dataset hashes matched the original datasets.
+- All 28 automated tests passed.
+- Model evaluation results were reproduced successfully.
+- Hyperparameter trial results matched within numerical tolerance, excluding execution-time measurements.
+- No differences were detected in tracked result figures.
+
+The held-out test set remains reserved for final model evaluation.
+
+## Individual Contributions
+
+Individual responsibilities and completed tasks are documented in [Individual Contributions](docs/individual_contributions.md).
