@@ -1,0 +1,6 @@
+model,metric,train_mean,validation_mean,validation_std
+DummyClassifier,accuracy,0.8846792156772751,0.884679397537883,0.0006402968676077938
+DummyClassifier,precision,0.0,0.0,0.0
+DummyClassifier,recall,0.0,0.0,0.0
+DummyClassifier,f1,0.0,0.0,0.0
+DummyClassifier,roc_auc,0.5,0.5,0.0
