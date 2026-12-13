@@ -1,0 +1,181 @@
+model,fold,feature
+KNN,1,numeric__age
+KNN,1,numeric__pdays
+KNN,1,categorical__job_housemaid
+KNN,1,categorical__job_retired
+KNN,1,categorical__education_tertiary
+KNN,1,categorical__education_unknown
+KNN,1,categorical__default_no
+KNN,1,categorical__housing_no
+KNN,1,categorical__housing_yes
+KNN,1,categorical__poutcome_other
+KNN,1,categorical__poutcome_success
+KNN,1,categorical__poutcome_unknown
+KNN,2,numeric__pdays
+KNN,2,numeric__previous
+KNN,2,categorical__job_blue-collar
+KNN,2,categorical__job_entrepreneur
+KNN,2,categorical__job_services
+KNN,2,categorical__job_unemployed
+KNN,2,categorical__education_primary
+KNN,2,categorical__education_tertiary
+KNN,2,categorical__housing_yes
+KNN,2,categorical__loan_no
+KNN,2,categorical__poutcome_success
+KNN,2,categorical__poutcome_unknown
+KNN,3,numeric__age
+KNN,3,numeric__pdays
+KNN,3,numeric__previous
+KNN,3,categorical__job_management
+KNN,3,categorical__job_retired
+KNN,3,categorical__job_unemployed
+KNN,3,categorical__job_unknown
+KNN,3,categorical__marital_married
+KNN,3,categorical__marital_single
+KNN,3,categorical__housing_no
+KNN,3,categorical__poutcome_success
+KNN,3,categorical__poutcome_unknown
+KNN,4,numeric__age
+KNN,4,numeric__pdays
+KNN,4,numeric__previous
+KNN,4,categorical__job_blue-collar
+KNN,4,categorical__job_unemployed
+KNN,4,categorical__marital_single
+KNN,4,categorical__default_no
+KNN,4,categorical__default_yes
+KNN,4,categorical__housing_yes
+KNN,4,categorical__loan_no
+KNN,4,categorical__poutcome_success
+KNN,4,categorical__poutcome_unknown
+KNN,5,numeric__balance
+KNN,5,numeric__pdays
+KNN,5,numeric__previous
+KNN,5,categorical__job_blue-collar
+KNN,5,categorical__job_technician
+KNN,5,categorical__education_tertiary
+KNN,5,categorical__default_yes
+KNN,5,categorical__housing_yes
+KNN,5,categorical__loan_yes
+KNN,5,categorical__poutcome_other
+KNN,5,categorical__poutcome_success
+KNN,5,categorical__poutcome_unknown
+Naive Bayes,1,numeric__age
+Naive Bayes,1,numeric__pdays
+Naive Bayes,1,categorical__job_housemaid
+Naive Bayes,1,categorical__job_retired
+Naive Bayes,1,categorical__education_tertiary
+Naive Bayes,1,categorical__education_unknown
+Naive Bayes,1,categorical__default_no
+Naive Bayes,1,categorical__housing_no
+Naive Bayes,1,categorical__housing_yes
+Naive Bayes,1,categorical__poutcome_other
+Naive Bayes,1,categorical__poutcome_success
+Naive Bayes,1,categorical__poutcome_unknown
+Naive Bayes,2,numeric__pdays
+Naive Bayes,2,numeric__previous
+Naive Bayes,2,categorical__job_blue-collar
+Naive Bayes,2,categorical__job_entrepreneur
+Naive Bayes,2,categorical__job_services
+Naive Bayes,2,categorical__job_unemployed
+Naive Bayes,2,categorical__education_primary
+Naive Bayes,2,categorical__education_tertiary
+Naive Bayes,2,categorical__housing_yes
+Naive Bayes,2,categorical__loan_no
+Naive Bayes,2,categorical__poutcome_success
+Naive Bayes,2,categorical__poutcome_unknown
+Naive Bayes,3,numeric__age
+Naive Bayes,3,numeric__pdays
+Naive Bayes,3,numeric__previous
+Naive Bayes,3,categorical__job_management
+Naive Bayes,3,categorical__job_retired
+Naive Bayes,3,categorical__job_unemployed
+Naive Bayes,3,categorical__job_unknown
+Naive Bayes,3,categorical__marital_married
+Naive Bayes,3,categorical__marital_single
+Naive Bayes,3,categorical__housing_no
+Naive Bayes,3,categorical__poutcome_success
+Naive Bayes,3,categorical__poutcome_unknown
+Naive Bayes,4,numeric__age
+Naive Bayes,4,numeric__pdays
+Naive Bayes,4,numeric__previous
+Naive Bayes,4,categorical__job_blue-collar
+Naive Bayes,4,categorical__job_unemployed
+Naive Bayes,4,categorical__marital_single
+Naive Bayes,4,categorical__default_no
+Naive Bayes,4,categorical__default_yes
+Naive Bayes,4,categorical__housing_yes
+Naive Bayes,4,categorical__loan_no
+Naive Bayes,4,categorical__poutcome_success
+Naive Bayes,4,categorical__poutcome_unknown
+Naive Bayes,5,numeric__balance
+Naive Bayes,5,numeric__pdays
+Naive Bayes,5,numeric__previous
+Naive Bayes,5,categorical__job_blue-collar
+Naive Bayes,5,categorical__job_technician
+Naive Bayes,5,categorical__education_tertiary
+Naive Bayes,5,categorical__default_yes
+Naive Bayes,5,categorical__housing_yes
+Naive Bayes,5,categorical__loan_yes
+Naive Bayes,5,categorical__poutcome_other
+Naive Bayes,5,categorical__poutcome_success
+Naive Bayes,5,categorical__poutcome_unknown
+Decision Tree,1,numeric__age
+Decision Tree,1,numeric__pdays
+Decision Tree,1,categorical__job_housemaid
+Decision Tree,1,categorical__job_retired
+Decision Tree,1,categorical__education_tertiary
+Decision Tree,1,categorical__education_unknown
+Decision Tree,1,categorical__default_no
+Decision Tree,1,categorical__housing_no
+Decision Tree,1,categorical__housing_yes
+Decision Tree,1,categorical__poutcome_other
+Decision Tree,1,categorical__poutcome_success
+Decision Tree,1,categorical__poutcome_unknown
+Decision Tree,2,numeric__pdays
+Decision Tree,2,numeric__previous
+Decision Tree,2,categorical__job_blue-collar
+Decision Tree,2,categorical__job_entrepreneur
+Decision Tree,2,categorical__job_services
+Decision Tree,2,categorical__job_unemployed
+Decision Tree,2,categorical__education_primary
+Decision Tree,2,categorical__education_tertiary
+Decision Tree,2,categorical__housing_yes
+Decision Tree,2,categorical__loan_no
+Decision Tree,2,categorical__poutcome_success
+Decision Tree,2,categorical__poutcome_unknown
+Decision Tree,3,numeric__age
+Decision Tree,3,numeric__pdays
+Decision Tree,3,numeric__previous
+Decision Tree,3,categorical__job_management
+Decision Tree,3,categorical__job_retired
+Decision Tree,3,categorical__job_unemployed
+Decision Tree,3,categorical__job_unknown
+Decision Tree,3,categorical__marital_married
+Decision Tree,3,categorical__marital_single
+Decision Tree,3,categorical__housing_no
+Decision Tree,3,categorical__poutcome_success
+Decision Tree,3,categorical__poutcome_unknown
+Decision Tree,4,numeric__age
+Decision Tree,4,numeric__pdays
+Decision Tree,4,numeric__previous
+Decision Tree,4,categorical__job_blue-collar
+Decision Tree,4,categorical__job_unemployed
+Decision Tree,4,categorical__marital_single
+Decision Tree,4,categorical__default_no
+Decision Tree,4,categorical__default_yes
+Decision Tree,4,categorical__housing_yes
+Decision Tree,4,categorical__loan_no
+Decision Tree,4,categorical__poutcome_success
+Decision Tree,4,categorical__poutcome_unknown
+Decision Tree,5,numeric__balance
+Decision Tree,5,numeric__pdays
+Decision Tree,5,numeric__previous
+Decision Tree,5,categorical__job_blue-collar
+Decision Tree,5,categorical__job_technician
+Decision Tree,5,categorical__education_tertiary
+Decision Tree,5,categorical__default_yes
+Decision Tree,5,categorical__housing_yes
+Decision Tree,5,categorical__loan_yes
+Decision Tree,5,categorical__poutcome_other
+Decision Tree,5,categorical__poutcome_success
+Decision Tree,5,categorical__poutcome_unknown
