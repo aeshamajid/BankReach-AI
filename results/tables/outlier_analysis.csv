@@ -1,0 +1,7 @@
+feature,lower_bound,upper_bound,outlier_count,percentage
+age,10.5,70.5,40,1.11
+balance,-2054.125,3596.875,405,11.2
+day,-9.0,39.0,0,0.0
+campaign,-2.0,6.0,255,7.05
+pdays,-1.0,-1.0,669,18.5
+previous,0.0,0.0,669,18.5
