@@ -1,0 +1,293 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "base_commit": "8d4c93b",
+  "atol": 1e-08,
+  "rtol": 1e-06,
+  "original_files_unchanged": true,
+  "dataset_hashes_identical": true,
+  "comparisons": [
+    {
+      "file": "aesha_model_evaluation.csv",
+      "match": false,
+      "max_absolute_differences": {
+        "roc_auc": 0.0005401118305106145,
+        "average_precision": 0.000560369435716801
+      },
+      "ignored_columns": [],
+      "difference": "DataFrame.iloc[:, 5] (column name=\"roc_auc\") are different\n\nDataFrame.iloc[:, 5] (column name=\"roc_auc\") values are different (14.28571 %)\n[index]: [0, 1, 2, 3, 4, 5, 6]\n[left]:  [0.5, 0.6278509546223603, 0.5810415125230232, 0.6693522331244101, 0.6693522331244101, 0.5621911973390966, 0.5958749099501267]\n[right]: [0.5, 0.6283910664528709, 0.5810415125230232, 0.6693522331244101, 0.6693522331244101, 0.5621911973390966, 0.5958749099501267]\nAt positional index 1, first diff: 0.6278509546223603 != 0.6283910664528709"
+    },
+    {
+      "file": "aesha_oof_predictions.csv",
+      "match": false,
+      "max_absolute_differences": {
+        "positive_score": 0.2
+      },
+      "ignored_columns": [],
+      "difference": "DataFrame.iloc[:, 5] (column name=\"positive_score\") are different\n\nDataFrame.iloc[:, 5] (column name=\"positive_score\") values are different (0.0079 %)\n[index]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, ...]\n[left]:  [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, ...]\n[right]: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, ...]\nAt positional index 6408, first diff: 0.2 != 0.4"
+    },
+    {
+      "file": "baseline_results.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    },
+    {
+      "file": "decision_tree_results.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    },
+    {
+      "file": "descriptive_statistics.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    },
+    {
+      "file": "feature_selection_comparison.csv",
+      "match": false,
+      "max_absolute_differences": {
+        "All Features": 0.0005333163009179076,
+        "difference": 0.0005333163009179076
+      },
+      "ignored_columns": [],
+      "difference": "DataFrame.iloc[:, 2] (column name=\"All Features\") are different\n\nDataFrame.iloc[:, 2] (column name=\"All Features\") values are different (6.66667 %)\n[index]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]\n[left]:  [0.8133261502487332, 0.227003402323606, 0.21778084810781104, 0.2374641422834194, 0.5621968701432153, 0.8849571689476781, 0.23557075859828722, 0.5388952231343536, 0.15355708548479632, 0.6281514641802736, 0.8144345613351367, 0.3145508417716159, 0.27439243818978204, 0.3693057946069994, 0.6716050986797065]\n[right]: [0.8133261502487332, 0.227003402323606, 0.21778084810781104, 0.2374641422834194, 0.5621968701432153, 0.8849571689476781, 0.23557075859828722, 0.5388952231343536, 0.15355708548479632, 0.6286847804811915, 0.8144345613351367, 0.3145508417716159, 0.27439243818978204, 0.3693057946069994, 0.6716050986797065]\nAt positional index 9, first diff: 0.6281514641802736 != 0.6286847804811915"
+    },
+    {
+      "file": "feature_selection_experiment.csv",
+      "match": false,
+      "max_absolute_differences": {
+        "train_mean": 1.4719137784280356e-05,
+        "validation_mean": 0.0005333163009179076,
+        "validation_std": 6.876850419493263e-05
+      },
+      "ignored_columns": [],
+      "difference": "DataFrame.iloc[:, 3] (column name=\"train_mean\") are different\n\nDataFrame.iloc[:, 3] (column name=\"train_mean\") values are different (3.33333 %)\n[index]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]\n[left]:  [0.9018253388849606, 0.749691706129524, 0.22242541943140742, 0.3425066435746861, 0.8979459728288838, 0.8946355704784622, 0.6780937111269807, 0.1876517235798673, 0.28968848330293046, 0.7865450836521226, 0.8155423808793009, 0.28209405030598655, 0.38669328010645376, 0.32593697849716685, 0.699017753235634, 0.8420212092048389, 0.30453091096760143, 0.285986585387783, 0.2941175718758545, 0.6753691007490439, 0.9990320748465678, 1.0, 0.9916059772347197, 0.9957849333700727, 0.9999949624617027, 0.9449661724609266, 0.9837626079032618, 0.530765496034957, 0.6695206014347782, 0.9195119501443523]\n[right]: [0.9018253388849606, 0.749691706129524, 0.22242541943140742, 0.3425066435746861, 0.8979606919666681, 0.8946355704784622, 0.6780937111269807, 0.1876517235798673, 0.28968848330293046, 0.7865450836521226, 0.8155423808793009, 0.28209405030598655, 0.38669328010645376, 0.32593697849716685, 0.699017753235634, 0.8420212092048389, 0.30453091096760143, 0.285986585387783, 0.2941175718758545, 0.6753691007490439, 0.9990320748465678, 1.0, 0.9916059772347197, 0.9957849333700727, 0.9999949624617027, 0.9449661724609266, 0.9837626079032618, 0.530765496034957, 0.6695206014347782, 0.9195119501443523]\nAt positional index 4, first diff: 0.8979459728288838 != 0.8979606919666681"
+    },
+    {
+      "file": "hyperparameter_trials.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [
+        "mean_fit_time",
+        "std_fit_time",
+        "mean_score_time",
+        "std_score_time"
+      ],
+      "difference": null
+    },
+    {
+      "file": "knn_results.csv",
+      "match": false,
+      "max_absolute_differences": {
+        "train_mean": 1.4719137784280356e-05,
+        "validation_mean": 0.0005333163009179076,
+        "validation_std": 6.876850419493263e-05
+      },
+      "ignored_columns": [],
+      "difference": "DataFrame.iloc[:, 2] (column name=\"train_mean\") are different\n\nDataFrame.iloc[:, 2] (column name=\"train_mean\") values are different (20.0 %)\n[index]: [0, 1, 2, 3, 4]\n[left]:  [0.9018253388849606, 0.749691706129524, 0.22242541943140742, 0.3425066435746861, 0.8979459728288838]\n[right]: [0.9018253388849606, 0.749691706129524, 0.22242541943140742, 0.3425066435746861, 0.8979606919666681]\nAt positional index 4, first diff: 0.8979459728288838 != 0.8979606919666681"
+    },
+    {
+      "file": "knn_scratch_summary.csv",
+      "match": false,
+      "max_absolute_differences": {
+        "roc_auc": 0.0005333163009180186
+      },
+      "ignored_columns": [],
+      "difference": "DataFrame.iloc[:, 5] (column name=\"roc_auc\") are different\n\nDataFrame.iloc[:, 5] (column name=\"roc_auc\") values are different (50.0 %)\n[index]: [0, 1]\n[left]:  [0.6282625334573819, 0.6281514641802735]\n[right]: [0.6282625334573819, 0.6286847804811915]\nAt positional index 1, first diff: 0.6281514641802735 != 0.6286847804811915"
+    },
+    {
+      "file": "knn_scratch_verification.csv",
+      "match": false,
+      "max_absolute_differences": {
+        "roc_auc": 0.0021112351190476497,
+        "score_agreement": 0.0013831258644536604
+      },
+      "ignored_columns": [],
+      "difference": "DataFrame.iloc[:, 6] (column name=\"roc_auc\") are different\n\nDataFrame.iloc[:, 6] (column name=\"roc_auc\") values are different (20.0 %)\n[index]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n[left]:  [0.6187220982142857, 0.6187220982142857, 0.5984657379518072, 0.5984657379518072, 0.6746611445783132, 0.6746611445783132, 0.6442676957831326, 0.6437123493975905, 0.605195990759371, 0.605195990759371]\n[right]: [0.6187220982142857, 0.6208333333333333, 0.5984657379518072, 0.5984657379518072, 0.6746611445783132, 0.6746611445783132, 0.6442676957831326, 0.6442676957831326, 0.605195990759371, 0.605195990759371]\nAt positional index 1, first diff: 0.6187220982142857 != 0.6208333333333333"
+    },
+    {
+      "file": "model_complexity_f1.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    },
+    {
+      "file": "model_complexity_results.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    },
+    {
+      "file": "naive_bayes_results.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    },
+    {
+      "file": "outlier_analysis.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    },
+    {
+      "file": "scaling_comparison.csv",
+      "match": false,
+      "max_absolute_differences": {
+        "Scaled": 0.0005333163009179076,
+        "Unscaled": 0.0014543625050728037,
+        "difference": 0.0019876788059907113
+      },
+      "ignored_columns": [],
+      "difference": "DataFrame.iloc[:, 1] (column name=\"Scaled\") are different\n\nDataFrame.iloc[:, 1] (column name=\"Scaled\") values are different (20.0 %)\n[index]: [0, 1, 2, 3, 4]\n[left]:  [0.8849571689476781, 0.23557075859828722, 0.5388952231343536, 0.15355708548479632, 0.6281514641802736]\n[right]: [0.8849571689476781, 0.23557075859828722, 0.5388952231343536, 0.15355708548479632, 0.6286847804811915]\nAt positional index 4, first diff: 0.6281514641802736 != 0.6286847804811915"
+    },
+    {
+      "file": "scaling_experiment.csv",
+      "match": false,
+      "max_absolute_differences": {
+        "train_mean": 3.071512755259409e-05,
+        "validation_mean": 0.0014543625050728037,
+        "validation_std": 0.00021391232397311583
+      },
+      "ignored_columns": [],
+      "difference": "DataFrame.iloc[:, 2] (column name=\"train_mean\") are different\n\nDataFrame.iloc[:, 2] (column name=\"train_mean\") values are different (20.0 %)\n[index]: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n[left]:  [0.8924224973812404, 0.6750915035760771, 0.13069716423009836, 0.21853913576246295, 0.876382545650365, 0.9018253388849606, 0.749691706129524, 0.22242541943140742, 0.3425066435746861, 0.8979459728288838]\n[right]: [0.8924224973812404, 0.6750915035760771, 0.13069716423009836, 0.21853913576246295, 0.8764132607779176, 0.9018253388849606, 0.749691706129524, 0.22242541943140742, 0.3425066435746861, 0.8979606919666681]\nAt positional index 4, first diff: 0.876382545650365 != 0.8764132607779176"
+    },
+    {
+      "file": "selected_features.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    },
+    {
+      "file": "tuned_model_results.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    },
+    {
+      "file": "tuning_comparison.csv",
+      "match": true,
+      "max_absolute_differences": {},
+      "ignored_columns": [],
+      "difference": null
+    }
+  ],
+  "original_file_sha256": {
+    ".gitignore": "db6ada0f5b364ca9378995a81a544e4edd75b1a7fc9d8216529abf3821cd7227",
+    "README.md": "5cb674a257b432e313b7cba960d99cffbccd9904918dace6aed38bb7a6c78a68",
+    "docs/data_dictionary.md": "b9a41b20b14a8c1aa242d19c0789987fe0b8e366784ca21e36724909e1a67d1b",
+    "docs/experiment_log.md": "4e85037f29d004393631c52937b445a66ec6fef1d88da524fb2b00c99f56f2f7",
+    "docs/individual_contributions.md": "1fd3c7fe39408f337220b1b8ededa487edfe57a2eb9143311e430e5a1aabcb49",
+    "experiments/feature_selection_experiment.py": "13ffe0eeca5cc9538b98a4180a8520c9f70a5917971b25b0b604815d2e40a443",
+    "experiments/hyperparameter_tuning.py": "7b45819577921b54b0bcc3083b8f4517912274b3810652c20bd3041f89267e99",
+    "experiments/model_complexity_experiment.py": "7fd7faee9a54b4688214a2851b661dbb91da139f33a1c0be7f05f822b3e8acae",
+    "experiments/scaling_experiment.py": "c06acd240dd772157b75670e51df59603e35498507193e09d2c55ffd4d429d0f",
+    "requirements.txt": "614908c9e51ff1e5af33f339d22d65d0d5368b285ff3891c7fbb4eeaf5ce1e2b",
+    "results/figures/aesha_model_comparison.png": "66294c3819244785427553b576884fc16819f9e0d976a88308a9de004f15747a",
+    "results/figures/aesha_precision_recall_curves.png": "1b2366db6b9409c4a323e8ac49f673bd3bb905a2286df7f7e8f5c0af84fa7168",
+    "results/figures/aesha_roc_curves.png": "05d3910664a79df55bafa5ccb73bcc9e7916665d6cb5de155ec977e5095d4ea2",
+    "results/figures/baseline_confusion_matrix.png": "f21c3df338bdfcd8cc65fca94f07fdd6a0814b27490262565d1c9d94e4891f30",
+    "results/figures/boxplot_age.png": "da5757b6b34225a8f05cd01af4d7a9cbc64f9aef327bd05576153652c6820724",
+    "results/figures/boxplot_balance.png": "1d8a240077fabb9521ecc267b4edc9d584b2d239759e6d88b817b039eba5dde7",
+    "results/figures/boxplot_campaign.png": "c8f2fdc0c8804452f7cd81734f057df20b72b1749cd55bfd248edb9307b04221",
+    "results/figures/boxplot_day.png": "1cc397f31716a831e9fa9c96013161de7e19d78ea28f0e079daedd882b4ceef0",
+    "results/figures/boxplot_pdays.png": "fbf3801916923872cb6f2c495f407eae832f39e45d26cf6ecaef6dd758dc5a94",
+    "results/figures/boxplot_previous.png": "3d7e1749e076bcce6a88accc0359002d57d9d64de8d9de6ef0f5c080a6ad335b",
+    "results/figures/class_distribution.png": "4f6a3df03a179fb6ee80d367983c8fce5c8a00bbe9737643d8eae5a5b98025c7",
+    "results/figures/correlation_matrix.png": "da7b729c39c6a6d268e68ddcc3d67a279c09dfc46e7514e194427afb2c05a443",
+    "results/figures/decision_tree_complexity.png": "0053216a6dd65b9d86e7302e7e0521e2b9d1b26cb4c250dd7d0b8f640fdc31b0",
+    "results/figures/decision_tree_initial_confusion_matrix.png": "1404fe62ed4adcff0ae7acbd8bea04d868b94dddb7290527ac47f90f03166cd9",
+    "results/figures/decision_tree_tuned_confusion_matrix.png": "14f220f3013a5d7e54b9543d4d2faa257f0bf56d466415cc7dc2c35e95482af3",
+    "results/figures/distribution_age.png": "ec8d48c835fbec2a9774db79db84e93c9394ccb8eb642a757d46da4a5b4b8371",
+    "results/figures/distribution_balance.png": "ec4ed9eded55722306c6c1a7088a5661dec4b6da6543ca0e86a6f02316e49987",
+    "results/figures/distribution_campaign.png": "acc45fec22b6f03e910b6b6f2840005e6b16cbec72f048a50cd7e34f9bbbeed0",
+    "results/figures/distribution_day.png": "97a12a0f99ed73d9aa33d4f4b45e84f6bf20fe9639b77fd3b32064c4ca537c60",
+    "results/figures/distribution_pdays.png": "7d100152f1120e15f2091fa9e14d1741c9543af95f825c9181b18c26c96c2017",
+    "results/figures/distribution_previous.png": "21d9f79c361032a32f6a73634adfde4ed002f9d9762226b29da05249e2b6d835",
+    "results/figures/feature_selection_experiment.png": "f0f00d2d6e1f7a5fdc92c46e081179bdba823fa2ec65a0e37711224535dfcc3b",
+    "results/figures/hyperparameter_tuning.png": "92a1fa7de08c5d0b30bf59c174ae3500427956796432ce344c52ad36e5b8a92b",
+    "results/figures/knn_complexity.png": "b1f70e94bb0aee97c33debfd5c8f2b7ec565da8b1d91bd690252f2c7b4f4eb30",
+    "results/figures/knn_initial_confusion_matrix.png": "b3f91e7d072b3166395ad2d1b3ba37370b805fb70ec18460738afc4476af2664",
+    "results/figures/knn_tuned_confusion_matrix.png": "065faef3e31d87632b59ccc3d06a12dd71b97572ce1434a8d0a8482a4f7e205a",
+    "results/figures/naive_bayes_initial_confusion_matrix.png": "bd641b2285c4fbde041ea1766283a6e05ec7907759d5137c8ca277aae258ca3b",
+    "results/figures/naive_bayes_tuned_confusion_matrix.png": "e11dfd766b9285f0e4820cde61d4fbb27758f97b8dbbd16878aa5954b83a29fa",
+    "results/figures/scaling_experiment.png": "d1c7e2f67328979f5a2c472ccaa22660c6862f28c1615d52c785a8d96ddd30ea",
+    "results/figures/unknown_values.png": "1875db39baa064de3dc59265ffbd16e2ca1d390866fc373b9297dc7f1d776d40",
+    "results/tables/aesha_model_evaluation.csv": "c5350323519e5da2b3cbf47839818c6ca02c1873b1a5caa25e90eca0c2fa8c02",
+    "results/tables/aesha_oof_predictions.csv": "df07f7eed8781669324723e95212653e620fd586e0f76a6fa58196f42179084b",
+    "results/tables/baseline_results.csv": "e2fa45aa7cfcafe19c3e1f9a552e4a60ef1712798c14b7dd387b78a67b8b6513",
+    "results/tables/best_hyperparameters.json": "9ec1fcb5b6b58c4b9dd322bf6db3a30224f422b822b9c19d30847de1e28cb16c",
+    "results/tables/decision_tree_results.csv": "ba7be20d317302f947a9761d2c437da920315debc8437c79a4fa58b7acad4d24",
+    "results/tables/descriptive_statistics.csv": "f4b5a754ef13ab06a1ce019309df5b03f6e183c61e9c60931c6f154c77db5230",
+    "results/tables/feature_selection_comparison.csv": "29454de088946d4981b07fba01101913044d3e680ec5c2ae111bc000604304d4",
+    "results/tables/feature_selection_experiment.csv": "4f2f485419424824cfe020b31bc0bbf4da0e6bb6dae67d2ed75e2436fddb9b1a",
+    "results/tables/hyperparameter_trials.csv": "c43cc0f235d096e49fa5f34db1922e09f92d028ee1cb2b01458994b329f04b05",
+    "results/tables/knn_results.csv": "6976b22fb811306a1aef34de47417736eae4b75a7f89332db1d66f242e678789",
+    "results/tables/knn_scratch_summary.csv": "e6283e24b8f0e59ee37e761904d885a956e9d4f59e5657564d1275a506f2fcf5",
+    "results/tables/knn_scratch_verification.csv": "06f126bbebc4d075750125cc8b4ee7b035528725e64b5cbb48b355ff496f0d42",
+    "results/tables/model_complexity_f1.csv": "05d57da6ed9ad32dbb1215d18fab7741f96e8c98578c172a0fdbd78aebe5b052",
+    "results/tables/model_complexity_results.csv": "1e0180631e39b5478be1f11476eea6fcaf09e5bd246d8aba6419c2820c8e9083",
+    "results/tables/naive_bayes_results.csv": "614bd3e19c1676f871a4b370220fe3f39d235878c8fca4919aabd51a3e48f807",
+    "results/tables/outlier_analysis.csv": "e5ae6aac5776a989980caa96ae50a7da4c342ac5be58bc88be88d19bb10cf857",
+    "results/tables/scaling_comparison.csv": "ede6912776251c895a59a74498105177e5c28465e9993da0c5779b66fc139c2a",
+    "results/tables/scaling_experiment.csv": "36cfcbc8ad86330e0564256d264341a990b70e99ab966c9a1781481bd15a6718",
+    "results/tables/selected_features.csv": "de0bfeaa818e11defd70af41d806c8251bc3496df8bd1b8f1d77503b7a51e9ad",
+    "results/tables/tuned_model_results.csv": "fdca80970cb32945f703b6ddf0e34893debc6de72ecbb0be5a41b172bd291e83",
+    "results/tables/tuning_comparison.csv": "3cb6c150464460e902cc4964b199256b9f10e0784bed53809b31cb113e7f8692",
+    "src/baseline.py": "83d039f723727e11e6fb4815fbc5ce0f414148ded37cfdff4cfd3d7dc4715029",
+    "src/check_preprocessing.py": "376cf4973fe2a9b1e6ecd6bc892307e0f64841c6716db0113ef7dd1907f3fc5f",
+    "src/config.py": "81bd8391f56a67c27dbf6e08a4181c9d6f341978c520e3ec7b1259358b3458b6",
+    "src/data_analysis.py": "aa2c9517a86210cb92f19e0f47e35bc0880a4f159397eed8f1c0a970cd9154f0",
+    "src/data_split.py": "7d8edf325e650432cc0bab4f37adb662dcb323a943b6bfbf4c5c30f6c34e22f8",
+    "src/download_dataset.py": "5a4ad4cc918f3bc81d4c2ad52b16d8dcb5b7e64f106343228713300bb6c24e84",
+    "src/eda.py": "93d5d0007975198d35a2064e11e72e2a64e8aaee46dcdc01ca6591bff95debfc",
+    "src/evaluation/evaluate_models.py": "cb332ce15f7ba47e93bb0264720e3a0e9cc086d729e77e9cc115f3bda03d79da",
+    "src/models/decision_tree_model.py": "923d4b0089a02b35a0d80000ed6b976e0d26b1c1cef71ab4aae0aabe93eaf368",
+    "src/models/knn_model.py": "9d63d195f99a33050a35d85ec9fb2480d9bede5c83588b48c165e0ec9659cbf1",
+    "src/models/knn_scratch.py": "56095d5e27c405161002422c1cf9f8e07c4166914a928fcd2d79b21bc9da3113",
+    "src/models/naive_bayes_model.py": "b1147f7a3d1e82538e25d1e6ace26bcaa5b0898eaf223a275f016e3c9cad7753",
+    "src/models/verify_knn_scratch.py": "a22358a76e122c9448387e3f9fe7ad577e85fdc90ac5d76e6aba9791a17f70ad",
+    "src/preprocessing/pipeline.py": "feca316f080abb434655fc75a09089681dbc1770b1b9823a7535fc82df9a81c5",
+    "tests/test_core.py": "489383a7cd9d08db44d3db4972f17f3d4d27228e4b41a56793727aeea91a8414"
+  },
+  "data_sha256": {
+    "data/raw/bank.csv": "dc8d576e9bda0f41ee891251bd84bab9a39ce576cba715aac08adc2374a01fde",
+    "data/processed/train.csv": "6372fea9d0152152ad9a51867ed3a2120e08da0e325429de28914f3001ddd40c",
+    "data/processed/test.csv": "9a896ae1a68445e1a30fa9ef6be7bef17eb5fd10a08b72f39dd87adf8ae24e09"
+  },
+  "classification_mismatches": 0,
+  "knn_tie_diagnostics": [
+    {
+      "model": "KNN Initial",
+      "row_index": 2792,
+      "fold": 1,
+      "distance_5": 0.41291575237902245,
+      "distance_6": 0.41291575237902245,
+      "tied_at_boundary": true,
+      "original_score": 0.2,
+      "reproduced_score": 0.4
+    },
+    {
+      "model": "KNN Initial",
+      "row_index": 2960,
+      "fold": 4,
+      "distance_5": 1.4142135623730951,
+      "distance_6": 1.4142135623730951,
+      "tied_at_boundary": true,
+      "original_score": 0.2,
+      "reproduced_score": 0.0
+    }
+  ],
+  "scientific_assessment": "small documented KNN boundary-tie variation",
+  "aggregate_metric_absolute_tolerance": 0.003,
+  "scientific_assessment_passed": true
+}
