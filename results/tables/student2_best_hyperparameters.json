@@ -1,0 +1,22 @@
+{
+  "Random Forest": {
+    "classifier__n_estimators": 200,
+    "classifier__min_samples_split": 2,
+    "classifier__min_samples_leaf": 5,
+    "classifier__max_features": 0.7,
+    "classifier__max_depth": 8,
+    "classifier__class_weight": "balanced"
+  },
+  "Logistic Regression": {
+    "classifier__alpha": 10.0,
+    "classifier__class_weight": "balanced",
+    "classifier__l1_ratio": 1.0,
+    "classifier__solver": "newton-cd-gram"
+  },
+  "SVM": {
+    "classifier__C": 1.0,
+    "classifier__class_weight": "balanced",
+    "classifier__gamma": "auto",
+    "classifier__kernel": "rbf"
+  }
+}
