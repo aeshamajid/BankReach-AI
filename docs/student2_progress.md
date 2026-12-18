@@ -14,7 +14,7 @@ Latest user instructions authorize all phases, superseding the earlier RF-only s
 - [x] Freeze and push selection BEFORE accessing holdout for final evaluation (cdf87fb).
 - [x] Final evaluation, reproducible serialization, application.
 - [x] 62 tests, independent reproduction, documentation, Arabic defense guide, 8-page report.
-- [ ] Final QA, commits/pushes, draft PR for review (never merge).
+- [x] Final QA, commits/pushes, draft PR #2 for review (never merge).
 
 All original files remain protected. Outputs use student2 names. Data and artifacts
 remain ignored. No development script may load test.csv. Shared source/docs need
@@ -30,7 +30,9 @@ Browser verified dashboard, negative-balance single prediction, synthetic batch
 upload (3 scored, 1 prioritized), ranking and actual CSV download.
 Report: 8 pages, all rendered and visually reviewed; actual app screenshots included.
 
-Next: final documentation commit/push and draft PR for Aesha review, never merge.
+Delivery: https://github.com/aeshamajid/BankReach-AI/pull/2 (draft).
+Review requested from aeshamajid; no merge performed. Final handoff is recorded in
+docs/student2_delivery_report.md. Main remains at 8d4c93b; original files untouched.
 
 Student 1 strict reproduction has documented small KNN score/AUC differences:
 two OOF score changes at fifth/sixth-neighbor ties, zero class mismatches. All
