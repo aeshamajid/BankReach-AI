@@ -1,0 +1,32 @@
+[
+  {
+    "model": "Baseline",
+    "brier_score": 0.115320796460177,
+    "status": "uncalibrated; descriptive OOF diagnostic, not calibrated probability"
+  },
+  {
+    "model": "KNN",
+    "brier_score": 0.15505530973451329,
+    "status": "uncalibrated; descriptive OOF diagnostic, not calibrated probability"
+  },
+  {
+    "model": "Naive Bayes",
+    "brier_score": 0.1654005549826643,
+    "status": "uncalibrated; descriptive OOF diagnostic, not calibrated probability"
+  },
+  {
+    "model": "Decision Tree",
+    "brier_score": 0.2130803477852889,
+    "status": "uncalibrated; descriptive OOF diagnostic, not calibrated probability"
+  },
+  {
+    "model": "Random Forest",
+    "brier_score": 0.17532842386719336,
+    "status": "uncalibrated; descriptive OOF diagnostic, not calibrated probability"
+  },
+  {
+    "model": "Logistic Regression",
+    "brier_score": 0.21131612323659463,
+    "status": "uncalibrated; descriptive OOF diagnostic, not calibrated probability"
+  }
+]
