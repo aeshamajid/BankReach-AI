@@ -1,0 +1,382 @@
+[
+  {
+    "model": "Baseline",
+    "outer_fold": 1,
+    "parameters": {},
+    "outer_train_rows": 2892,
+    "outer_validation_rows": 724
+  },
+  {
+    "model": "Baseline",
+    "outer_fold": 2,
+    "parameters": {},
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Baseline",
+    "outer_fold": 3,
+    "parameters": {},
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Baseline",
+    "outer_fold": 4,
+    "parameters": {},
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Baseline",
+    "outer_fold": 5,
+    "parameters": {},
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "KNN",
+    "outer_fold": 1,
+    "parameters": {
+      "classifier__metric": "manhattan",
+      "classifier__n_neighbors": 1,
+      "classifier__weights": "uniform"
+    },
+    "outer_train_rows": 2892,
+    "outer_validation_rows": 724
+  },
+  {
+    "model": "KNN",
+    "outer_fold": 2,
+    "parameters": {
+      "classifier__metric": "manhattan",
+      "classifier__n_neighbors": 1,
+      "classifier__weights": "uniform"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "KNN",
+    "outer_fold": 3,
+    "parameters": {
+      "classifier__metric": "euclidean",
+      "classifier__n_neighbors": 1,
+      "classifier__weights": "uniform"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "KNN",
+    "outer_fold": 4,
+    "parameters": {
+      "classifier__metric": "manhattan",
+      "classifier__n_neighbors": 5,
+      "classifier__weights": "uniform"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "KNN",
+    "outer_fold": 5,
+    "parameters": {
+      "classifier__metric": "manhattan",
+      "classifier__n_neighbors": 1,
+      "classifier__weights": "uniform"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Naive Bayes",
+    "outer_fold": 1,
+    "parameters": {
+      "classifier__var_smoothing": 1e-09
+    },
+    "outer_train_rows": 2892,
+    "outer_validation_rows": 724
+  },
+  {
+    "model": "Naive Bayes",
+    "outer_fold": 2,
+    "parameters": {
+      "classifier__var_smoothing": 1e-09
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Naive Bayes",
+    "outer_fold": 3,
+    "parameters": {
+      "classifier__var_smoothing": 1e-09
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Naive Bayes",
+    "outer_fold": 4,
+    "parameters": {
+      "classifier__var_smoothing": 1e-09
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Naive Bayes",
+    "outer_fold": 5,
+    "parameters": {
+      "classifier__var_smoothing": 1e-09
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Decision Tree",
+    "outer_fold": 1,
+    "parameters": {
+      "classifier__class_weight": "balanced",
+      "classifier__max_depth": 2,
+      "classifier__min_samples_leaf": 1
+    },
+    "outer_train_rows": 2892,
+    "outer_validation_rows": 724
+  },
+  {
+    "model": "Decision Tree",
+    "outer_fold": 2,
+    "parameters": {
+      "classifier__class_weight": "balanced",
+      "classifier__max_depth": 5,
+      "classifier__min_samples_leaf": 1
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Decision Tree",
+    "outer_fold": 3,
+    "parameters": {
+      "classifier__class_weight": "balanced",
+      "classifier__max_depth": 2,
+      "classifier__min_samples_leaf": 5
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Decision Tree",
+    "outer_fold": 4,
+    "parameters": {
+      "classifier__class_weight": "balanced",
+      "classifier__max_depth": 5,
+      "classifier__min_samples_leaf": 5
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Decision Tree",
+    "outer_fold": 5,
+    "parameters": {
+      "classifier__class_weight": "balanced",
+      "classifier__max_depth": 5,
+      "classifier__min_samples_leaf": 5
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Random Forest",
+    "outer_fold": 1,
+    "parameters": {
+      "classifier__n_estimators": 200,
+      "classifier__min_samples_split": 2,
+      "classifier__min_samples_leaf": 5,
+      "classifier__max_features": "sqrt",
+      "classifier__max_depth": 8,
+      "classifier__class_weight": "balanced"
+    },
+    "outer_train_rows": 2892,
+    "outer_validation_rows": 724
+  },
+  {
+    "model": "Random Forest",
+    "outer_fold": 2,
+    "parameters": {
+      "classifier__n_estimators": 100,
+      "classifier__min_samples_split": 2,
+      "classifier__min_samples_leaf": 1,
+      "classifier__max_features": "sqrt",
+      "classifier__max_depth": 8,
+      "classifier__class_weight": "balanced"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Random Forest",
+    "outer_fold": 3,
+    "parameters": {
+      "classifier__n_estimators": 100,
+      "classifier__min_samples_split": 10,
+      "classifier__min_samples_leaf": 5,
+      "classifier__max_features": 0.7,
+      "classifier__max_depth": null,
+      "classifier__class_weight": "balanced"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Random Forest",
+    "outer_fold": 4,
+    "parameters": {
+      "classifier__n_estimators": 100,
+      "classifier__min_samples_split": 2,
+      "classifier__min_samples_leaf": 1,
+      "classifier__max_features": "sqrt",
+      "classifier__max_depth": 8,
+      "classifier__class_weight": "balanced"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Random Forest",
+    "outer_fold": 5,
+    "parameters": {
+      "classifier__n_estimators": 100,
+      "classifier__min_samples_split": 2,
+      "classifier__min_samples_leaf": 1,
+      "classifier__max_features": "sqrt",
+      "classifier__max_depth": 8,
+      "classifier__class_weight": "balanced"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Logistic Regression",
+    "outer_fold": 1,
+    "parameters": {
+      "classifier__alpha": 10.0,
+      "classifier__class_weight": "balanced",
+      "classifier__l1_ratio": 1.0,
+      "classifier__solver": "newton-cd-gram"
+    },
+    "outer_train_rows": 2892,
+    "outer_validation_rows": 724
+  },
+  {
+    "model": "Logistic Regression",
+    "outer_fold": 2,
+    "parameters": {
+      "classifier__alpha": 10.0,
+      "classifier__class_weight": "balanced",
+      "classifier__l1_ratio": 1.0,
+      "classifier__solver": "newton-cd-gram"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Logistic Regression",
+    "outer_fold": 3,
+    "parameters": {
+      "classifier__alpha": 10.0,
+      "classifier__class_weight": "balanced",
+      "classifier__l1_ratio": 1.0,
+      "classifier__solver": "newton-cd-gram"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Logistic Regression",
+    "outer_fold": 4,
+    "parameters": {
+      "classifier__alpha": 10.0,
+      "classifier__class_weight": "balanced",
+      "classifier__l1_ratio": 1.0,
+      "classifier__solver": "newton-cd-gram"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "Logistic Regression",
+    "outer_fold": 5,
+    "parameters": {
+      "classifier__alpha": 10.0,
+      "classifier__class_weight": "balanced",
+      "classifier__l1_ratio": 1.0,
+      "classifier__solver": "newton-cd-gram"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "SVM",
+    "outer_fold": 1,
+    "parameters": {
+      "classifier__C": 1.0,
+      "classifier__class_weight": "balanced",
+      "classifier__gamma": "auto",
+      "classifier__kernel": "rbf"
+    },
+    "outer_train_rows": 2892,
+    "outer_validation_rows": 724
+  },
+  {
+    "model": "SVM",
+    "outer_fold": 2,
+    "parameters": {
+      "classifier__C": 1.0,
+      "classifier__class_weight": "balanced",
+      "classifier__gamma": "auto",
+      "classifier__kernel": "rbf"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "SVM",
+    "outer_fold": 3,
+    "parameters": {
+      "classifier__C": 0.1,
+      "classifier__class_weight": "balanced",
+      "classifier__gamma": "auto",
+      "classifier__kernel": "rbf"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "SVM",
+    "outer_fold": 4,
+    "parameters": {
+      "classifier__C": 0.1,
+      "classifier__class_weight": "balanced",
+      "classifier__gamma": "auto",
+      "classifier__kernel": "rbf"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  },
+  {
+    "model": "SVM",
+    "outer_fold": 5,
+    "parameters": {
+      "classifier__C": 10.0,
+      "classifier__class_weight": "balanced",
+      "classifier__gamma": "auto",
+      "classifier__kernel": "rbf"
+    },
+    "outer_train_rows": 2893,
+    "outer_validation_rows": 723
+  }
+]
