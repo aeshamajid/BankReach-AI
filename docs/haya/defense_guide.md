@@ -2,7 +2,7 @@
 
 النموذج النهائي الفعلي: **Random Forest**، الحد **0.630049**. F1 النهائي **0.3187** وRecall **0.2788** وROC-AUC **0.6924**.
 
-نتائج كل موضوع مرتبطة بالجداول الفعلية في student2_experiment_log.md؛ فرّقي دائماً بين mean CV وpooled OOF وfinal test.
+نتائج كل موضوع مرتبطة بالجداول الفعلية في experiment_log.md؛ فرّقي دائماً بين mean CV وpooled OOF وfinal test.
 
 ## Random Forest
 

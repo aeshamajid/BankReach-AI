@@ -36,12 +36,14 @@ def main():
     chosen = choices[(choices.model == decision['model']) & (choices.cost_fn == 3)].iloc[0]
     search = json.loads((TABLES / 'student2_search_summary.json').read_text())
     docs = ROOT / 'docs'
+    (docs / 'haya').mkdir(parents=True, exist_ok=True)
+    (docs / 'archive').mkdir(parents=True, exist_ok=True)
     initial = pd.concat([read(f'student2_{name}_results.csv') for name in ('random_forest', 'logistic_regression', 'svm')])
     initial_f1 = initial[initial.metric == 'f1'][['model', 'train_mean', 'validation_mean', 'validation_std']]
     tuned_f1 = tuning[tuning.metric == 'f1'][['model', 'train_mean', 'validation_mean', 'validation_std']]
     log = '# Student 2 experiment log - Haya Abdat\n\n'
     log += ('All results below are executed evidence, not targets. Python 3.12.10; 125 unchanged pins. '
-            'Original source, results and split fingerprints are preserved. See student2_reproducibility.md '
+            'Original source, results and split fingerprints are preserved. See reproducibility.md '
             'for strict KNN score differences despite identical classifications.\n\n')
     for title, frame in [('Initial 5-fold F1', initial_f1), ('Controlled scaling', scaling[scaling.metric.isin(['f1', 'roc_auc'])]),
                          ('MI selection', selection[selection.metric.isin(['f1', 'roc_auc'])]),
@@ -82,7 +84,7 @@ def main():
             'real future performance. Error IDs and threshold-near cases are in student2_failure_cases.csv; '
             'subgroup results are descriptive and do not certify fairness. No calibration claim is made.\n\n')
     log += f"QA: {qa['test_count']} tests passed; all original file and dataset hashes unchanged.\n"
-    (docs / 'student2_experiment_log.md').write_text(log, encoding='utf8')
+    (docs / 'haya' / 'experiment_log.md').write_text(log, encoding='utf8')
 
     topics = [
         ('Random Forest', 'عينات Bootstrap وأشجار متنوعة بميزات عشوائية؛ متوسط درجاتها يقلل تباين شجرة منفردة.', 'src/models/random_forest_model.py', 'Why random features?', 'They decorrelate trees; averaging reduces variance.'),
@@ -113,7 +115,7 @@ def main():
     guide = '# دليل هيا عبدات للمناقشة العملية\n\n'
     guide += f"النموذج النهائي الفعلي: **{decision['model']}**، الحد **{decision['threshold']:.6f}**. "
     guide += f"F1 النهائي **{final['f1']:.4f}** وRecall **{final['recall']:.4f}** وROC-AUC **{final['roc_auc']:.4f}**.\n\n"
-    guide += 'نتائج كل موضوع مرتبطة بالجداول الفعلية في student2_experiment_log.md؛ فرّقي دائماً بين mean CV وpooled OOF وfinal test.\n\n'
+    guide += 'نتائج كل موضوع مرتبطة بالجداول الفعلية في experiment_log.md؛ فرّقي دائماً بين mean CV وpooled OOF وfinal test.\n\n'
     for title, explanation, path, question, answer in topics:
         guide += f'## {title}\n\n{explanation}\n\nالكود/الدليل: `{path}`.\n\n**سؤال الدكتور:** {question}\n\n**English answer:** {answer}\n\n'
     guide += '## ملخص النتائج التي لازم تعرفيها\n\n' + md_table(nested[['model', 'precision', 'recall', 'f1', 'roc_auc', 'average_precision']]) + '\n\n'
@@ -135,7 +137,7 @@ def main():
               '## كشف المساعدة بالذكاء الاصطناعي\n\n'
               'قولي بوضوح إن Codex ساعد في التنفيذ والتجارب والاختبارات، وإن مسؤوليتك فهم '
               'الكود وإعادة تشغيله وتفسير نتائجه. حفظ الأجوبة وحده لا يكفي؛ نفّذي التمارين بنفسك.\n')
-    (docs / 'student2_defense_guide.md').write_text(guide, encoding='utf8')
+    (docs / 'haya' / 'defense_guide.md').write_text(guide, encoding='utf8')
     contribution = ('# Haya Abdat - Student 2 contributions\n\n'
                     'Implemented Random Forest, Logistic Regression and SVM; controlled scaling, MI selection, '
                     'tuning and complexity studies; initial/tuned OOF and nested model comparison; hypothetical '
@@ -147,8 +149,8 @@ def main():
                     'KNN, Gaussian Naive Bayes, Decision Tree, NumPy KNN, experiments and documentation. '
                     'The technical report is an integrated draft for joint review, not a claim that Haya '
                     'implemented Aesha\'s work. AI assistance from ChatGPT/Codex is disclosed.\n')
-    (docs / 'student2_contributions.md').write_text(contribution, encoding='utf8')
-    (docs / 'proposed_shared_documentation.md').write_text(
+    (docs / 'haya' / 'contributions.md').write_text(contribution, encoding='utf8')
+    (docs / 'archive' / 'proposed_shared_documentation.md').write_text(
         '# Proposed additions for Aesha review (original documents unchanged)\n\n'
         '## README addition\n\nStudent 2 models, controlled experiments, nested comparison, costs, thresholds, '
         'robustness, frozen final evaluation and application are implemented. See application_guide.md '
@@ -208,7 +210,7 @@ def main():
         'Limitations. Historical single-dataset performance does not establish prospective or causal benefit. Minority-positive counts are limited. Dense MI assumptions, finite search budgets, nested model/threshold selection adaptation, uncalibrated scores and synthetic corruption constrain interpretation. No actual bank costs or demographic fairness certification is available.',
         'AI assistance. ChatGPT/Codex assisted implementation, debugging, test design, experiment execution and interpretation. Both students are responsible for understanding, reproducing and defending their submitted work. This report is a joint-review draft, not a claim of independent unaided authorship.',
         'References: UCI Bank Marketing (Moro et al.), https://archive.ics.uci.edu/dataset/222/bank+marketing ; original university project specification supplied by the instructor; sklearn 1.10 documentation for RandomForestClassifier, LogisticRegression, SVC and nested cross-validation; python.org release 3.12.10. Detailed URLs and reproducible commands appear in student2_model_documentation.md and application_guide.md.',
-        'Practical assessment. Predict the effect of depth, regularization, kernel, feature or threshold changes before running training-derived validation exercises. Never alter the frozen final decision or reuse the held-out test for practice. See the Arabic student2_defense_guide.md.'], image='student2_app_dashboard.jpg')
+        'Practical assessment. Predict the effect of depth, regularization, kernel, feature or threshold changes before running training-derived validation exercises. Never alter the frozen final decision or reuse the held-out test for practice. See the Arabic ../haya/defense_guide.md.'], image='student2_app_dashboard.jpg')
 
     report_source = '# Integrated technical report DRAFT (eight planned pages)\n\n'
     for index, (title, paragraphs, table, image) in enumerate(pages, 1):
@@ -216,8 +218,8 @@ def main():
         if table is not None:
             report_source += md_table(table) + '\n\n'
         if image:
-            report_source += f'![Executed experimental evidence](../results/figures/{image})\n\n'
-    (docs / 'student2_technical_report_draft.md').write_text(report_source, encoding='utf8')
+            report_source += f'![Executed experimental evidence](../../results/figures/{image})\n\n'
+    (docs / 'archive' / 'student2_technical_report_draft.md').write_text(report_source, encoding='utf8')
     sys.path.insert(0, str(ROOT / 'artifacts/authoring'))
     from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image, PageBreak
     from reportlab.lib import colors
@@ -264,7 +266,7 @@ def main():
         canvas.setFillColor(colors.HexColor('#456178'))
         canvas.drawString(48, 28, 'BankReach AI | Joint-review draft | Aesha Odeh & Haya Abdat')
         canvas.drawRightString(A4[0]-48, 28, str(document.page))
-    output = docs / 'student2_technical_report_draft.pdf'
+    output = docs / 'archive' / 'student2_technical_report_draft.pdf'
     SimpleDocTemplate(str(output), pagesize=A4, leftMargin=48, rightMargin=48,
                       topMargin=42, bottomMargin=45).build(story, onFirstPage=footer, onLaterPages=footer)
     count = len(PdfReader(str(output)).pages)

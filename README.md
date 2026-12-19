@@ -247,15 +247,18 @@ The interface supports dashboards, single-customer predictions, batch CSV rankin
 
 ## Documentation
 
+- [Aesha detailed contributions](docs/aesha/contributions.md)
+- [Historical documentation](docs/archive/historical_notes.md)
+
 - [Data Dictionary](docs/data_dictionary.md)
 - [Final joint technical report (PDF)](docs/BankReach_AI_Technical_Report.pdf)
-- [Aesha's experiment log](docs/experiment_log.md)
-- [Haya's experiment log](docs/student2_experiment_log.md)
+- [Aesha's experiment log](docs/aesha/experiment_log.md)
+- [Haya's experiment log](docs/haya/experiment_log.md)
 - [Frozen final model selection](docs/final_model_selection.md)
 - [Application and reproduction guide](docs/application_guide.md)
-- [Instructor requirements and evidence](docs/student2_compliance_matrix.md)
+- [Instructor requirements and evidence](docs/compliance_matrix.md)
 - [Individual contributions](docs/individual_contributions.md)
-- [Haya's detailed contributions](docs/student2_contributions.md)
+- [Haya's detailed contributions](docs/haya/contributions.md)
 
 ## Limitations
 
@@ -299,9 +302,9 @@ Verification results:
 - Hyperparameter trial results matched within numerical tolerance, excluding execution-time measurements.
 - No differences were detected in tracked result figures.
 
-Haya subsequently extended the verification to the integrated system. See [Student 2 reproducibility](docs/student2_reproducibility.md) for the independently recorded comparison, including the small KNN score differences at distance ties. No original numerical result was overwritten.
+Haya subsequently extended the verification to the integrated system. See [Student 2 reproducibility](docs/haya/reproducibility.md) for the independently recorded comparison, including the small KNN score differences at distance ties. No original numerical result was overwritten.
 
-The original strict integrity report documents the pre-finalization snapshot (commit `29e846a`). The README and contribution statement are intentionally updated for the final submission; the historical hashes remain unchanged as evidence and are not expected to match these approved documentation edits. On the final branch, use the full test suite and inspect the documented Git changes.
+The original strict integrity report documents the pre-finalization snapshot (commit `29e846a`). The README, contribution statement and documentation paths are intentionally updated for the final submission; the historical hashes remain unchanged as evidence and are not expected to match these approved documentation edits. On the final branch, use the full test suite and inspect the documented Git changes.
 
 ## Individual Contributions
 
