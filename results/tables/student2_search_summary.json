@@ -1,0 +1,29 @@
+[
+  {
+    "model": "Random Forest",
+    "configurations": 12,
+    "search_space_size": 96,
+    "cv_fits": 60,
+    "refit_fits": 1,
+    "seconds": 133.80636329995468,
+    "best_f1": 0.3248698256027468
+  },
+  {
+    "model": "Logistic Regression",
+    "configurations": 12,
+    "search_space_size": 12,
+    "cv_fits": 60,
+    "refit_fits": 1,
+    "seconds": 12.6927285999991,
+    "best_f1": 0.29959823659281576
+  },
+  {
+    "model": "SVM",
+    "configurations": 18,
+    "search_space_size": 18,
+    "cv_fits": 90,
+    "refit_fits": 1,
+    "seconds": 224.07549469999503,
+    "best_f1": 0.3100829495583838
+  }
+]

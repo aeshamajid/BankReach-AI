@@ -1,0 +1,181 @@
+model,fold,feature
+Random Forest,1,numeric__age
+Random Forest,1,numeric__pdays
+Random Forest,1,categorical__job_housemaid
+Random Forest,1,categorical__job_retired
+Random Forest,1,categorical__education_tertiary
+Random Forest,1,categorical__education_unknown
+Random Forest,1,categorical__default_no
+Random Forest,1,categorical__housing_no
+Random Forest,1,categorical__housing_yes
+Random Forest,1,categorical__poutcome_other
+Random Forest,1,categorical__poutcome_success
+Random Forest,1,categorical__poutcome_unknown
+Random Forest,2,numeric__pdays
+Random Forest,2,numeric__previous
+Random Forest,2,categorical__job_blue-collar
+Random Forest,2,categorical__job_entrepreneur
+Random Forest,2,categorical__job_services
+Random Forest,2,categorical__job_unemployed
+Random Forest,2,categorical__education_primary
+Random Forest,2,categorical__education_tertiary
+Random Forest,2,categorical__housing_yes
+Random Forest,2,categorical__loan_no
+Random Forest,2,categorical__poutcome_success
+Random Forest,2,categorical__poutcome_unknown
+Random Forest,3,numeric__age
+Random Forest,3,numeric__pdays
+Random Forest,3,numeric__previous
+Random Forest,3,categorical__job_management
+Random Forest,3,categorical__job_retired
+Random Forest,3,categorical__job_unemployed
+Random Forest,3,categorical__job_unknown
+Random Forest,3,categorical__marital_married
+Random Forest,3,categorical__marital_single
+Random Forest,3,categorical__housing_no
+Random Forest,3,categorical__poutcome_success
+Random Forest,3,categorical__poutcome_unknown
+Random Forest,4,numeric__age
+Random Forest,4,numeric__pdays
+Random Forest,4,numeric__previous
+Random Forest,4,categorical__job_blue-collar
+Random Forest,4,categorical__job_unemployed
+Random Forest,4,categorical__marital_single
+Random Forest,4,categorical__default_no
+Random Forest,4,categorical__default_yes
+Random Forest,4,categorical__housing_yes
+Random Forest,4,categorical__loan_no
+Random Forest,4,categorical__poutcome_success
+Random Forest,4,categorical__poutcome_unknown
+Random Forest,5,numeric__balance
+Random Forest,5,numeric__pdays
+Random Forest,5,numeric__previous
+Random Forest,5,categorical__job_blue-collar
+Random Forest,5,categorical__job_technician
+Random Forest,5,categorical__education_tertiary
+Random Forest,5,categorical__default_yes
+Random Forest,5,categorical__housing_yes
+Random Forest,5,categorical__loan_yes
+Random Forest,5,categorical__poutcome_other
+Random Forest,5,categorical__poutcome_success
+Random Forest,5,categorical__poutcome_unknown
+Logistic Regression,1,numeric__age
+Logistic Regression,1,numeric__pdays
+Logistic Regression,1,categorical__job_housemaid
+Logistic Regression,1,categorical__job_retired
+Logistic Regression,1,categorical__education_tertiary
+Logistic Regression,1,categorical__education_unknown
+Logistic Regression,1,categorical__default_no
+Logistic Regression,1,categorical__housing_no
+Logistic Regression,1,categorical__housing_yes
+Logistic Regression,1,categorical__poutcome_other
+Logistic Regression,1,categorical__poutcome_success
+Logistic Regression,1,categorical__poutcome_unknown
+Logistic Regression,2,numeric__pdays
+Logistic Regression,2,numeric__previous
+Logistic Regression,2,categorical__job_blue-collar
+Logistic Regression,2,categorical__job_entrepreneur
+Logistic Regression,2,categorical__job_services
+Logistic Regression,2,categorical__job_unemployed
+Logistic Regression,2,categorical__education_primary
+Logistic Regression,2,categorical__education_tertiary
+Logistic Regression,2,categorical__housing_yes
+Logistic Regression,2,categorical__loan_no
+Logistic Regression,2,categorical__poutcome_success
+Logistic Regression,2,categorical__poutcome_unknown
+Logistic Regression,3,numeric__age
+Logistic Regression,3,numeric__pdays
+Logistic Regression,3,numeric__previous
+Logistic Regression,3,categorical__job_management
+Logistic Regression,3,categorical__job_retired
+Logistic Regression,3,categorical__job_unemployed
+Logistic Regression,3,categorical__job_unknown
+Logistic Regression,3,categorical__marital_married
+Logistic Regression,3,categorical__marital_single
+Logistic Regression,3,categorical__housing_no
+Logistic Regression,3,categorical__poutcome_success
+Logistic Regression,3,categorical__poutcome_unknown
+Logistic Regression,4,numeric__age
+Logistic Regression,4,numeric__pdays
+Logistic Regression,4,numeric__previous
+Logistic Regression,4,categorical__job_blue-collar
+Logistic Regression,4,categorical__job_unemployed
+Logistic Regression,4,categorical__marital_single
+Logistic Regression,4,categorical__default_no
+Logistic Regression,4,categorical__default_yes
+Logistic Regression,4,categorical__housing_yes
+Logistic Regression,4,categorical__loan_no
+Logistic Regression,4,categorical__poutcome_success
+Logistic Regression,4,categorical__poutcome_unknown
+Logistic Regression,5,numeric__balance
+Logistic Regression,5,numeric__pdays
+Logistic Regression,5,numeric__previous
+Logistic Regression,5,categorical__job_blue-collar
+Logistic Regression,5,categorical__job_technician
+Logistic Regression,5,categorical__education_tertiary
+Logistic Regression,5,categorical__default_yes
+Logistic Regression,5,categorical__housing_yes
+Logistic Regression,5,categorical__loan_yes
+Logistic Regression,5,categorical__poutcome_other
+Logistic Regression,5,categorical__poutcome_success
+Logistic Regression,5,categorical__poutcome_unknown
+SVM,1,numeric__age
+SVM,1,numeric__pdays
+SVM,1,categorical__job_housemaid
+SVM,1,categorical__job_retired
+SVM,1,categorical__education_tertiary
+SVM,1,categorical__education_unknown
+SVM,1,categorical__default_no
+SVM,1,categorical__housing_no
+SVM,1,categorical__housing_yes
+SVM,1,categorical__poutcome_other
+SVM,1,categorical__poutcome_success
+SVM,1,categorical__poutcome_unknown
+SVM,2,numeric__pdays
+SVM,2,numeric__previous
+SVM,2,categorical__job_blue-collar
+SVM,2,categorical__job_entrepreneur
+SVM,2,categorical__job_services
+SVM,2,categorical__job_unemployed
+SVM,2,categorical__education_primary
+SVM,2,categorical__education_tertiary
+SVM,2,categorical__housing_yes
+SVM,2,categorical__loan_no
+SVM,2,categorical__poutcome_success
+SVM,2,categorical__poutcome_unknown
+SVM,3,numeric__age
+SVM,3,numeric__pdays
+SVM,3,numeric__previous
+SVM,3,categorical__job_management
+SVM,3,categorical__job_retired
+SVM,3,categorical__job_unemployed
+SVM,3,categorical__job_unknown
+SVM,3,categorical__marital_married
+SVM,3,categorical__marital_single
+SVM,3,categorical__housing_no
+SVM,3,categorical__poutcome_success
+SVM,3,categorical__poutcome_unknown
+SVM,4,numeric__age
+SVM,4,numeric__pdays
+SVM,4,numeric__previous
+SVM,4,categorical__job_blue-collar
+SVM,4,categorical__job_unemployed
+SVM,4,categorical__marital_single
+SVM,4,categorical__default_no
+SVM,4,categorical__default_yes
+SVM,4,categorical__housing_yes
+SVM,4,categorical__loan_no
+SVM,4,categorical__poutcome_success
+SVM,4,categorical__poutcome_unknown
+SVM,5,numeric__balance
+SVM,5,numeric__pdays
+SVM,5,numeric__previous
+SVM,5,categorical__job_blue-collar
+SVM,5,categorical__job_technician
+SVM,5,categorical__education_tertiary
+SVM,5,categorical__default_yes
+SVM,5,categorical__housing_yes
+SVM,5,categorical__loan_yes
+SVM,5,categorical__poutcome_other
+SVM,5,categorical__poutcome_success
+SVM,5,categorical__poutcome_unknown

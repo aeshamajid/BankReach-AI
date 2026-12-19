@@ -1,0 +1,46 @@
+{
+  "python": "3.12.10",
+  "original_files_checked": 76,
+  "changed_original_files": [],
+  "changed_data_files": [],
+  "pinned_packages_checked": 125,
+  "pin_mismatches": [],
+  "test_count": 62,
+  "runs": [
+    {
+      "arguments": [
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "compileall",
+        "-q",
+        "src",
+        "experiments",
+        "app"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "pytest",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\\Users\\Hp\\Desktop\\BankReach-AI\\.venv312\\Scripts\\python.exe\ncachedir: .pytest_cache\nrootdir: C:\\Users\\Hp\\Desktop\\BankReach-AI\nplugins: anyio-4.16.0, platformdirs-4.14.10\ncollecting ... collected 62 items\n\ntests/test_application.py::test_app_starts_and_predicts_unseen_customer PASSED [  1%]\ntests/test_application.py::test_app_insights_and_about PASSED            [  3%]\ntests/test_application.py::test_actual_artifact_batch_predictions_and_score_contract PASSED [  4%]\ntests/test_core.py::test_random_state PASSED                             [  6%]\ntests/test_core.py::test_holdout_ratio PASSED                            [  8%]\ntests/test_core.py::test_cv_folds PASSED                                 [  9%]\ntests/test_core.py::test_training_size PASSED                            [ 11%]\ntests/test_core.py::test_target_encoding PASSED                          [ 12%]\ntests/test_core.py::test_class_distribution PASSED                       [ 14%]\ntests/test_core.py::test_no_duplicate_training_records PASSED            [ 16%]\ntests/test_core.py::test_stratified_split_configuration PASSED           [ 17%]\ntests/test_core.py::test_excluded_features PASSED                        [ 19%]\ntests/test_core.py::test_duration_removed PASSED                         [ 20%]\ntests/test_core.py::test_feature_count PASSED                            [ 22%]\ntests/test_core.py::test_preprocessing_output PASSED                     [ 24%]\ntests/test_core.py::test_scaled_numeric_features PASSED                  [ 25%]\ntests/test_core.py::test_unscaled_numeric_features PASSED                [ 27%]\ntests/test_core.py::test_missing_numeric_value PASSED                    [ 29%]\ntests/test_core.py::test_missing_categorical_value PASSED                [ 30%]\ntests/test_core.py::test_unseen_category PASSED                          [ 32%]\ntests/test_core.py::test_preprocessor_uses_training_statistics PASSED    [ 33%]\ntests/test_core.py::test_euclidean_distance PASSED                       [ 35%]\ntests/test_core.py::test_knn_predictions PASSED                          [ 37%]\ntests/test_core.py::test_knn_class_scores PASSED                         [ 38%]\ntests/test_core.py::test_invalid_k[0] PASSED                             [ 40%]\ntests/test_core.py::test_invalid_k[-1] PASSED                            [ 41%]\ntests/test_core.py::test_invalid_k[10] PASSED                            [ 43%]\ntests/test_core.py::test_sklearn_agreement PASSED                        [ 45%]\ntests/test_core.py::test_cv_no_overlap PASSED                            [ 46%]\ntests/test_core.py::test_cv_stratification PASSED                        [ 48%]\ntests/test_core.py::test_cv_reproducibility PASSED                       [ 50%]\ntests/test_decision_support.py::test_threshold_boundary_and_cost PASSED  [ 51%]\ntests/test_decision_support.py::test_invalid_threshold_scores[score0-0.5] PASSED [ 53%]\ntests/test_decision_support.py::test_invalid_threshold_scores[score1-0.5] PASSED [ 54%]\ntests/test_decision_support.py::test_invalid_threshold_scores[score2-nan] PASSED [ 56%]\ntests/test_decision_support.py::test_invalid_costs[values0] PASSED       [ 58%]\ntests/test_decision_support.py::test_invalid_costs[values1] PASSED       [ 59%]\ntests/test_decision_support.py::test_invalid_costs[values2] PASSED       [ 61%]\ntests/test_decision_support.py::test_negative_balance_sentinel_missing_unknown PASSED [ 62%]\ntests/test_decision_support.py::test_invalid_inputs[age-17] PASSED       [ 64%]\ntests/test_decision_support.py::test_invalid_inputs[age-130] PASSED      [ 66%]\ntests/test_decision_support.py::test_invalid_inputs[age-30.5] PASSED     [ 67%]\ntests/test_decision_support.py::test_invalid_inputs[pdays--2] PASSED     [ 69%]\ntests/test_decision_support.py::test_invalid_inputs[previous--1] PASSED  [ 70%]\ntests/test_decision_support.py::test_invalid_inputs[balance-inf] PASSED  [ 72%]\ntests/test_decision_support.py::test_invalid_inputs[balance-invalid] PASSED [ 74%]\ntests/test_decision_support.py::test_invalid_inputs[loan-9] PASSED       [ 75%]\ntests/test_decision_support.py::test_missing_extra_and_empty_columns PASSED [ 77%]\ntests/test_decision_support.py::test_serialization_batch_ranking_and_missing PASSED [ 79%]\ntests/test_decision_support.py::test_training_loader_never_reads_holdout PASSED [ 80%]\ntests/test_decision_support.py::test_synthetic_examples_are_not_training_records PASSED [ 82%]\ntests/test_decision_support.py::test_robustness_preserves_sentinel_and_original PASSED [ 83%]\ntests/test_final_evaluation_guards.py::test_final_evaluation_rejects_wrong_branch PASSED [ 85%]\ntests/test_final_evaluation_guards.py::test_final_evaluation_rejects_unpushed_freeze PASSED [ 87%]\ntests/test_final_evaluation_guards.py::test_final_evaluation_cannot_repeat PASSED [ 88%]\ntests/test_logistic_regression.py::test_lr_convergence_shape_and_probabilities PASSED [ 90%]\ntests/test_random_forest.py::test_rf_reproducible_predictions_and_scores PASSED [ 91%]\ntests/test_random_forest.py::test_rf_missing_and_unknown_do_not_refit_preprocessing PASSED [ 93%]\ntests/test_student2_experiments.py::test_feature_selection_fold_fit_and_shape PASSED [ 95%]\ntests/test_student2_experiments.py::test_search_keeps_preprocessing_inside_and_uses_five_folds PASSED [ 96%]\ntests/test_student2_experiments.py::test_confusion_matrix_includes_every_record PASSED [ 98%]\ntests/test_svm.py::test_svm_margin_default_threshold_matches_predictions PASSED [100%]\n\n============================= 62 passed in 42.99s =============================\n",
+      "stderr": ""
+    }
+  ],
+  "working_environment_314_preserved": true
+}

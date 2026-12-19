@@ -1,0 +1,76 @@
+{
+  "independent_environment": "artifacts\\independent_venv\\Scripts\\python.exe",
+  "copied_tracked_files": 185,
+  "runs": [
+    {
+      "arguments": [
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "stdout": "No broken requirements found.\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "src/train_final_model.py"
+      ],
+      "exit_code": 0,
+      "stdout": "Saved and verified artifacts/final_model.joblib; no test data read.\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "-m",
+        "pytest",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "stdout": "..............................................................           [100%]\n62 passed in 12.55s\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "src/models/random_forest_model.py"
+      ],
+      "exit_code": 0,
+      "stdout": "        model            metric  train_mean  train_std  validation_mean  validation_std\nRandom Forest          accuracy    0.998963   0.000219         0.883296        0.003139\nRandom Forest         precision    1.000000   0.000000         0.489098        0.049210\nRandom Forest            recall    0.991005   0.001905         0.160872        0.062056\nRandom Forest                f1    0.995481   0.000961         0.234816        0.067883\nRandom Forest           roc_auc    0.999994   0.000002         0.676168        0.032681\nRandom Forest average_precision    0.999936   0.000019         0.296171        0.044349\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "src/models/logistic_regression_model.py"
+      ],
+      "exit_code": 0,
+      "stdout": "              model            metric  train_mean  train_std  validation_mean  validation_std\nLogistic Regression          accuracy    0.892976   0.001543         0.891595        0.004110\nLogistic Regression         precision    0.670451   0.021751         0.645128        0.076214\nLogistic Regression            recall    0.140891   0.012634         0.131928        0.027460\nLogistic Regression                f1    0.232720   0.018357         0.218348        0.041213\nLogistic Regression           roc_auc    0.707887   0.007189         0.678736        0.026461\nLogistic Regression average_precision    0.334877   0.012561         0.315372        0.045889\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "src/models/svm_model.py"
+      ],
+      "exit_code": 0,
+      "stdout": "model            metric  train_mean  train_std  validation_mean  validation_std\n  SVM          accuracy    0.897608   0.000849         0.889659        0.005169\n  SVM         precision    0.775423   0.022969         0.604978        0.076165\n  SVM            recall    0.158278   0.009062         0.108090        0.045342\n  SVM                f1    0.262689   0.011877         0.181499        0.066931\n  SVM           roc_auc    0.851637   0.009089         0.637326        0.021815\n  SVM average_precision    0.594956   0.008527         0.311631        0.037282\n",
+      "stderr": ""
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "random_forest",
+      "match": true
+    },
+    {
+      "model": "logistic_regression",
+      "match": true
+    },
+    {
+      "model": "svm",
+      "match": true
+    }
+  ],
+  "heldout_evaluation_repeated": false,
+  "atol": 1e-08,
+  "rtol": 1e-06
+}

@@ -1,0 +1,10 @@
+{
+  "model": "Random Forest",
+  "threshold": 0.6300493286864146,
+  "score_type": "uncalibrated_score",
+  "cost_fp": 1,
+  "cost_fn": 3,
+  "model_rule": "Highest nested outer pooled F1 at model default; AP breaks ties",
+  "threshold_rule": "Lowest FP+3FN cost among 201 score-quantile grid thresholds plus default/endpoints; F1 then higher threshold break ties",
+  "limitations": "Model/threshold selection across outer predictions remains adaptive. Outer CV evaluates inner tuning, not the entire model-and-threshold selection. Final independent holdout is reserved for the frozen decision."
+}

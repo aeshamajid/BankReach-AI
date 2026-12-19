@@ -1,0 +1,4 @@
+age,balance,pdays,previous,job,marital,education,default,housing,loan,poutcome
+37,1850,-1,0,management,married,tertiary,no,yes,no,unknown
+59,-275,180,2,retired,divorced,secondary,no,no,no,success
+28,430,-1,0,technician,single,secondary,no,no,yes,unknown

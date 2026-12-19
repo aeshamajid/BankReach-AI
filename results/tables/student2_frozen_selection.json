@@ -1,0 +1,48 @@
+{
+  "model": "Random Forest",
+  "threshold": 0.6300493286864146,
+  "score_type": "uncalibrated_score",
+  "cost_fp": 1,
+  "cost_fn": 3,
+  "model_rule": "Highest nested outer pooled F1 at model default; AP breaks ties",
+  "threshold_rule": "Lowest FP+3FN cost among 201 score-quantile grid thresholds plus default/endpoints; F1 then higher threshold break ties",
+  "limitations": "Model/threshold selection across outer predictions remains adaptive. Outer CV evaluates inner tuning, not the entire model-and-threshold selection. Final independent holdout is reserved for the frozen decision.",
+  "parameters": {
+    "classifier__n_estimators": 200,
+    "classifier__min_samples_split": 2,
+    "classifier__min_samples_leaf": 5,
+    "classifier__max_features": 0.7,
+    "classifier__max_depth": 8,
+    "classifier__class_weight": "balanced"
+  },
+  "input_features": [
+    "age",
+    "balance",
+    "pdays",
+    "previous",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "poutcome"
+  ],
+  "random_state": 42,
+  "python": "3.12.10",
+  "training_sha256": "6372fea9d0152152ad9a51867ed3a2120e08da0e325429de28914f3001ddd40c",
+  "preprocessing": "Original shared pipeline, fold-specific fitting; all 11 original features",
+  "calibration": "None. Outputs are explicitly labelled model scores, not calibrated probabilities.",
+  "selection_evidence": [
+    "student2_nested_comparison.csv",
+    "student2_threshold_choices.csv",
+    "student2_robustness.csv"
+  ],
+  "freeze_status": "Must be committed and pushed before final evaluation",
+  "selection_tradeoff": {
+    "best_cost_model_under_1_to_3": "Random Forest",
+    "best_validation_cost": 1054.0,
+    "selected_model_validation_cost": 1054.0,
+    "reason": "Model family follows the predeclared nested default-F1 rule; costs set its threshold. This is not a claim that the selected family minimizes every hypothetical cost. Small validation differences are not statistical proof of superiority."
+  }
+}
