@@ -53,7 +53,7 @@ https://archive.ics.uci.edu/dataset/222/bank+marketing
 - Matplotlib
 - Seaborn
 - SciPy
-- Streamlit (planned application)
+- Streamlit
 - Joblib
 - Git and GitHub
 
@@ -66,9 +66,9 @@ https://archive.ics.uci.edu/dataset/222/bank+marketing
 | Gaussian Naive Bayes | Completed |
 | Decision Tree | Completed |
 | KNN From Scratch | Completed |
-| Random Forest | Pending |
-| Logistic Regression | Pending |
-| Support Vector Machine | Pending |
+| Random Forest | Completed |
+| Logistic Regression | Completed |
+| Support Vector Machine | Completed |
 
 ## Experimental Methodology
 
@@ -82,8 +82,11 @@ https://archive.ics.uci.edu/dataset/222/bank+marketing
 - Hyperparameter optimization
 - Model complexity analysis
 - Out-of-fold evaluation
+- Nested cross-validation (five outer and three inner folds)
+- Validation-derived error costs and threshold selection
+- Robustness analysis and frozen held-out test evaluation
 
-The held-out test set is reserved for final evaluation.
+The fixed held-out test set was reserved until the final model and threshold were frozen.
 
 ## Installation
 
@@ -94,11 +97,7 @@ git clone https://github.com/aeshamajid/BankReach-AI.git
 cd BankReach-AI
 ```
 
-Switch to the current development branch:
-
-```bash
-git switch feature/aesha-data-and-models
-```
+Use Python 3.12.10 for the verified environment. The integrated project is on the final delivery branch during review; after the pull requests are merged, use the default branch.
 
 Create a virtual environment:
 
@@ -126,7 +125,7 @@ Download the original dataset:
 python src/download_dataset.py
 ```
 
-Inspect and split the dataset:
+Inspect and split the dataset (fresh checkout only; preserve an existing held-out split):
 
 ```bash
 python src/data_analysis.py
@@ -166,7 +165,9 @@ Generate preliminary evaluation results:
 python src/evaluation/evaluate_models.py
 ```
 
-## Preliminary Results
+For the additional three classifiers, nested validation, threshold and robustness experiments, follow the [application and reproduction guide](docs/application_guide.md). Do not rerun the frozen final-test evaluator for experimentation.
+
+## Preliminary Results (Aesha)
 
 Pooled out-of-fold evaluation:
 
@@ -181,6 +182,46 @@ Pooled out-of-fold evaluation:
 
 These are preliminary validation results,
 not final held-out test results.
+
+## Integrated Model Comparison
+
+Pooled nested outer-validation results (initial decision rules):
+
+| Model | F1 | ROC-AUC |
+|---|---:|---:|
+| Baseline | 0.0000 | 0.5000 |
+| KNN | 0.2444 | 0.5890 |
+| Naive Bayes | 0.3146 | 0.6694 |
+| Decision Tree | 0.2616 | 0.5949 |
+| Random Forest | 0.3205 | 0.6782 |
+| Logistic Regression | 0.2996 | 0.6773 |
+| SVM | 0.2988 | 0.6649 |
+
+Random Forest was selected by the declared highest nested F1 criterion, with average precision as a tie-breaker. The validation-derived decision threshold of 0.6300493286864146 was frozen before the independent test evaluation.
+
+## Final Held-Out Evaluation
+
+| Metric | Value |
+|---|---:|
+| Accuracy | 0.8630 |
+| Precision | 0.3718 |
+| Recall | 0.2788 |
+| F1 | 0.3187 |
+| ROC-AUC | 0.6924 |
+| Average precision | 0.3085 |
+
+The test set contains 905 records (TN = 752, FP = 49, FN = 75, TP = 29). Metrics are historical predictive performance, not guaranteed subscriptions or evidence of causal marketing benefit. The score is uncalibrated.
+
+## Run the Application
+
+After dependency installation and, for a fresh checkout, data download and the original split:
+
+```powershell
+python src/train_final_model.py
+python -m streamlit run app/streamlit_app.py
+```
+
+The interface supports dashboards, single-customer predictions, batch CSV ranking and export, model insights, and methodology. The local model is regenerated from the frozen configuration; no held-out data is used for training.
 
 ## Project Structure
 
@@ -207,7 +248,14 @@ not final held-out test results.
 ## Documentation
 
 - [Data Dictionary](docs/data_dictionary.md)
-- [Experiment Log](docs/experiment_log.md)
+- [Final joint technical report (PDF)](docs/BankReach_AI_Technical_Report.pdf)
+- [Aesha's experiment log](docs/experiment_log.md)
+- [Haya's experiment log](docs/student2_experiment_log.md)
+- [Frozen final model selection](docs/final_model_selection.md)
+- [Application and reproduction guide](docs/application_guide.md)
+- [Instructor requirements and evidence](docs/student2_compliance_matrix.md)
+- [Individual contributions](docs/individual_contributions.md)
+- [Haya's detailed contributions](docs/student2_contributions.md)
 
 ## Limitations
 
@@ -220,36 +268,25 @@ not final held-out test results.
 
 ## Project Status
 
-Development in progress.
-
-Remaining work includes additional classifiers,
-threshold optimization, cost-sensitive evaluation,
-robustness testing, final held-out evaluation,
-and the decision support application.
+Technical implementation, controlled experiments, frozen held-out evaluation, application and the final joint report are completed. Repository integration, submission approval and individual defense remain team responsibilities.
 
 ## AI Assistance
 
-ChatGPT was used to assist with implementation,
-debugging, experiment design, interpretation,
-and documentation. Team members are responsible
-for executing, verifying, understanding, and
-explaining the submitted work.
+Aesha Odeh used ChatGPT; Haya Abdat used Codex. AI assisted implementation, debugging, experiments, testing, documentation and interpretation. Both students must independently understand, reproduce, explain and modify their work.
 
 ## Automated Testing
 
-Run the automated test suite using:
+Run the full automated test suite using:
 
 ```bash
-python -m pytest tests/test_core.py -v
+python -m pytest tests -v
 ```
 
-The project currently includes 28 automated tests covering data splitting, preprocessing, KNN correctness, leakage prevention, and cross-validation.
-
-**Test result:** 28/28 passed.
+Recorded results: 62/62 tests passed, including Aesha's 28 original tests and Haya's 34 additional tests. The suite covers data preparation, leakage prevention, model correctness, cross-validation, deployment and application behavior.
 
 ## Reproducibility Verification
 
-The implementation was verified using an independent repository copy and a newly created Python virtual environment.
+Aesha’s original implementation was verified using an independent repository copy and a newly created Python virtual environment.
 
 Verification results:
 
@@ -262,7 +299,9 @@ Verification results:
 - Hyperparameter trial results matched within numerical tolerance, excluding execution-time measurements.
 - No differences were detected in tracked result figures.
 
-The held-out test set remains reserved for final model evaluation.
+Haya subsequently extended the verification to the integrated system. See [Student 2 reproducibility](docs/student2_reproducibility.md) for the independently recorded comparison, including the small KNN score differences at distance ties. No original numerical result was overwritten.
+
+The original strict integrity report documents the pre-finalization snapshot (commit `29e846a`). The README and contribution statement are intentionally updated for the final submission; the historical hashes remain unchanged as evidence and are not expected to match these approved documentation edits. On the final branch, use the full test suite and inspect the documented Git changes.
 
 ## Individual Contributions
 

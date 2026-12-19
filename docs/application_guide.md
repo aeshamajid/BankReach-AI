@@ -63,14 +63,14 @@ The final test evaluation has a one-run evidence guard and requires committed,
 pushed selection documents. Do not rerun it for development or practical exercises.
 Use the committed final metrics and predictions for inspection instead.
 
-Tests and integrity verification:
+Tests for the current integrated checkout:
 
 ```powershell
 .\.venv312\Scripts\python.exe -m pytest tests -v
-.\.venv312\Scripts\python.exe src/verify_student2_integrity.py
 ```
+
+The strict original-file hash verifier (`src/verify_student2_integrity.py`) was designed for the pre-finalization Student 2 snapshot. The README and shared contribution statement were intentionally updated after that verification, so running the original hash verifier on the final branch will detect those approved edits (and Windows line endings can also affect the byte hashes). The previous quality-assurance JSON is historical evidence, not a check to overwrite. Use the final test suite and Git diff for current verification. To reproduce the original strict integrity check, use the separate historical checkout at commit `29e846a` with its matching environment and data.
 
 Model artifacts, data, temporary environments and authoring dependencies remain
 ignored. The application can regenerate the model from source; a binary model
-upload is not needed. Shared README/contribution updates are proposed separately
-for Aesha's approval.
+upload is not needed. The [final joint report](BankReach_AI_Technical_Report.pdf) and [shared contribution statement](individual_contributions.md) are the current delivery documentation.

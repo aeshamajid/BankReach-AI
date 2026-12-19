@@ -37,8 +37,8 @@ requirements and the user's more detailed Student 2 instructions to evidence.
 | Independent clean workspace / fresh environment | Verified | `experiments/verify_student2_reproducibility.py`, separate installed environment and copied tracked files; all 62 tests and three model CV reproductions pass in `student2_independent_verification.json`; final holdout is not reevaluated |
 | Stable dataset source / dictionary / reproducible dependencies | Verified | Original UCI source link, dictionary, scripts, requirements preserved; `docs/application_guide.md` |
 | Experiment log incl. negative results | Verified | `docs/student2_experiment_log.md`, complete trial CSVs and warnings; original log preserved |
-| 6-10 page technical report | Verified | `docs/student2_technical_report_draft.pdf`: 8 pages; Markdown source and generator; rendered visual review; actual figures and screenshot |
-| Individual contribution and AI disclosure | Verified | `docs/student2_contributions.md`, report and app; original Aesha contribution remains intact; proposed shared updates separate |
+| 6-10 page technical report | Verified | [BankReach AI final joint technical report](BankReach_AI_Technical_Report.pdf): 10 pages; original results and figures, shared contribution statement, AI disclosure and rendered visual review |
+| Individual contribution and AI disclosure | Verified | `docs/individual_contributions.md`, `docs/student2_contributions.md` and final report; Aesha used ChatGPT, Haya used Codex |
 | Individual practical defense (20 marks) | Prepared; student assessment remains human | Arabic `docs/student2_defense_guide.md` and safe `student2_defense_exercises.py`; actual depth/feature-removal exercise executed without frozen/test changes |
 | Git history and review | Verified commits/push; review remains human | Existing feature branch, independent commits; no main commit, destructive Git command, force push or merge; draft PR delivery recorded in final handoff |
 
@@ -50,3 +50,5 @@ prospective robustness. Strict Student 1 score reproduction is not exact at KNN 
 Restricted AppTest runs stalled; running with normal host permissions passed all
 three AppTest tests. No test was skipped or weakened to obtain success. Final test
 evaluation was not repeated while diagnosing application tests.
+
+Final documentation note: this matrix records the earlier technical verification. The joint report supersedes the PDF draft, which remains in Git history with its source and generator. The final README and shared contribution statement are intentional documentation changes after the original-file integrity check; the recorded evidence and experiment outputs remain unchanged.
