@@ -69,7 +69,7 @@ Tests for the current integrated checkout:
 .\.venv312\Scripts\python.exe -m pytest tests -v
 ```
 
-The strict original-file hash verifier (`src/verify_student2_integrity.py`) was designed for the pre-finalization Student 2 snapshot. The README and shared contribution statement were intentionally updated after that verification, so running the original hash verifier on the final branch will detect those approved edits (and Windows line endings can also affect the byte hashes). The previous quality-assurance JSON is historical evidence, not a check to overwrite. Use the final test suite and Git diff for current verification. To reproduce the original strict integrity check, use the separate historical checkout at commit `29e846a` with its matching environment and data.
+The strict original-file hash verifier (`src/verify_student2_integrity.py`) was designed for the pre-finalization Student 2 snapshot. The README, shared contribution statement and documentation layout were intentionally updated after that verification, so running the original hash verifier on the final branch will detect those approved edits (and Windows line endings can also affect the byte hashes). The previous quality-assurance JSON is historical evidence, not a check to overwrite. Use the final test suite and Git diff for current verification. To reproduce the original strict integrity check, use the separate historical checkout at commit `29e846a` with its matching environment and data.
 
 Model artifacts, data, temporary environments and authoring dependencies remain
 ignored. The application can regenerate the model from source; a binary model

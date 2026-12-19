@@ -1,6 +1,6 @@
 # Student 2 experiment log - Haya Abdat
 
-All results below are executed evidence, not targets. Python 3.12.10; 125 unchanged pins. Original source, results and split fingerprints are preserved. See student2_reproducibility.md for strict KNN score differences despite identical classifications.
+All results below are executed evidence, not targets. Python 3.12.10; 125 unchanged pins. Original source, results and split fingerprints are preserved. See reproducibility.md for strict KNN score differences despite identical classifications.
 
 ## Initial 5-fold F1
 

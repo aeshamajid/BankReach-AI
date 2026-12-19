@@ -28,7 +28,7 @@ Both Python environments are preserved. The separate official signed Python 3.12
 
 Reproduction limitation. All 25,312 original OOF classifications match. Two KNN scores differ at tied fifth/sixth neighbor distances; pooled initial KNN ROC-AUC differs by 0.0005401. Strict mismatch flags are retained; no original result is replaced. The 98 original tuning trials reproduce within strict numeric tolerance excluding time columns.
 
-![Executed experimental evidence](../results/figures/class_distribution.png)
+![Executed experimental evidence](../../results/figures/class_distribution.png)
 
 ## Page 3: Models and controlled experiments
 
@@ -46,7 +46,7 @@ Tuning uses F1: RF samples 12 of 96 seeded configurations, LR searches 12 and SV
 | Logistic Regression | 0.3150 | 0.2996 | 0.0166 |
 | SVM | 0.3639 | 0.3101 | 0.0284 |
 
-![Executed experimental evidence](../results/figures/student2_model_complexity.png)
+![Executed experimental evidence](../../results/figures/student2_model_complexity.png)
 
 ## Page 4: Nested evaluation and comprehensive model comparison
 
@@ -66,7 +66,7 @@ The final candidate rule uses highest nested default-threshold pooled F1, then A
 | Logistic Regression | 0.2085 | 0.5324 | 0.2996 | 0.6773 | 0.2912 |
 | SVM | 0.2190 | 0.4700 | 0.2988 | 0.6649 | 0.2650 |
 
-![Executed experimental evidence](../results/figures/student2_nested_curves.png)
+![Executed experimental evidence](../../results/figures/student2_nested_curves.png)
 
 ## Page 5: Error costs, threshold selection and score interpretation
 
@@ -84,7 +84,7 @@ Probability-based outputs are explicitly uncalibrated model scores. Brier diagno
 | 3.0000 | 0.6300 | 0.4596 | 0.2590 | 0.3313 | 1054.0000 |
 | 5.0000 | 0.5798 | 0.3674 | 0.3189 | 0.3415 | 1649.0000 |
 
-![Executed experimental evidence](../results/figures/student2_thresholds.png)
+![Executed experimental evidence](../../results/figures/student2_thresholds.png)
 
 ## Page 6: Robustness, subgroup observations and failures
 
@@ -108,7 +108,7 @@ Failure analysis stores training-row IDs, actual/predicted classes, scores and d
 | shift | 0.5000 | 0.2750 | 0.2902 | 0.2824 | 0.6560 | 1207.0000 |
 | shift | 1.0000 | 0.2108 | 0.3094 | 0.2507 | 0.6357 | 1347.0000 |
 
-![Executed experimental evidence](../results/figures/student2_robustness.png)
+![Executed experimental evidence](../../results/figures/student2_robustness.png)
 
 ## Page 7: Frozen final evaluation and decision-support application
 
@@ -129,7 +129,7 @@ Actual score, threshold, class and a cautious outreach recommendation are displa
 | roc_auc | 0.6924 |
 | average_precision | 0.3085 |
 
-![Executed experimental evidence](../results/figures/student2_final_test.png)
+![Executed experimental evidence](../../results/figures/student2_final_test.png)
 
 ## Page 8: Verification, contributions, limitations and references
 
@@ -143,7 +143,7 @@ AI assistance. ChatGPT/Codex assisted implementation, debugging, test design, ex
 
 References: UCI Bank Marketing (Moro et al.), https://archive.ics.uci.edu/dataset/222/bank+marketing ; original university project specification supplied by the instructor; sklearn 1.10 documentation for RandomForestClassifier, LogisticRegression, SVC and nested cross-validation; python.org release 3.12.10. Detailed URLs and reproducible commands appear in student2_model_documentation.md and application_guide.md.
 
-Practical assessment. Predict the effect of depth, regularization, kernel, feature or threshold changes before running training-derived validation exercises. Never alter the frozen final decision or reuse the held-out test for practice. See the Arabic student2_defense_guide.md.
+Practical assessment. Predict the effect of depth, regularization, kernel, feature or threshold changes before running training-derived validation exercises. Never alter the frozen final decision or reuse the held-out test for practice. See the Arabic ../haya/defense_guide.md.
 
-![Executed experimental evidence](../results/figures/student2_app_dashboard.jpg)
+![Executed experimental evidence](../../results/figures/student2_app_dashboard.jpg)
 

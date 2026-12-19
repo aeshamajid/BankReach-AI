@@ -12,7 +12,7 @@ variance compared with a single unrestricted tree. sklearn averages class scores
 from trees and chooses the highest class, rather than just hard majority voting.
 Numerical scaling is disabled initially because axis-aligned split order usually
 does not need it. A forest can still overfit and perform poorly on rare positives.
-See `student2_random_forest.md` for the actual initial results and interpretation.
+See `random_forest.md` for the actual initial results and interpretation.
 
 ## Logistic Regression
 

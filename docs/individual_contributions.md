@@ -72,7 +72,7 @@ ChatGPT was used to assist with implementation guidance, debugging, testing, doc
 ### AI Assistance Disclosure
 Haya used Codex to assist with her project contributions. Both students remain responsible for understanding, reproducing, explaining and modifying their work independently.
 
-See [Haya's detailed contribution statement](student2_contributions.md).
+See [Haya's detailed contribution statement](haya/contributions.md).
 
 ## Shared Project Deliverables
 

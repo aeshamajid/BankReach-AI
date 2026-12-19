@@ -8,8 +8,8 @@ requirements and the user's more detailed Student 2 instructions to evidence.
 
 | Requirement / rubric | Status | Implementation and actual evidence |
 |---|---|---|
-| Real problem, decision, errors and intended user (10 marks) | Verified | `README.md`, `docs/data_dictionary.md`, `docs/student2_model_documentation.md`; application explains outreach priority, FP and FN |
-| Maximum two students | Verified | Aesha Odeh and Haya Abdat, `docs/student2_contributions.md`; attribution preserved |
+| Real problem, decision, errors and intended user (10 marks) | Verified | `README.md`, `docs/data_dictionary.md`, `docs/haya/model_documentation.md`; application explains outreach priority, FP and FN |
+| Maximum two students | Verified | Aesha Odeh and Haya Abdat, `docs/haya/contributions.md`; attribution preserved |
 | Documented >=2,000 records and >=10 meaningful features | Verified | UCI bank.csv, 4,521 records, 11 eligible inputs; original download script and reproducibility hashes |
 | Missing values, unknowns, duplicates, imbalance, outliers | Verified | Original EDA and IQR tables reproduced in isolated workspace; zero NaN/duplicates; classes 4000/521; original source unchanged |
 | Fixed stratified holdout | Verified | 3616/905, seed 42, class counts 3199/417 and 801/104; hashes unchanged in `student1_reproducibility.json` and `student2_quality_assurance.json` |
@@ -36,10 +36,10 @@ requirements and the user's more detailed Student 2 instructions to evidence.
 | Separate Python 3.12 environment | Verified | Official signed Python 3.12.10, `.venv312`, 125 pins match and pip check passes; original .venv 3.14 remains intact |
 | Independent clean workspace / fresh environment | Verified | `experiments/verify_student2_reproducibility.py`, separate installed environment and copied tracked files; all 62 tests and three model CV reproductions pass in `student2_independent_verification.json`; final holdout is not reevaluated |
 | Stable dataset source / dictionary / reproducible dependencies | Verified | Original UCI source link, dictionary, scripts, requirements preserved; `docs/application_guide.md` |
-| Experiment log incl. negative results | Verified | `docs/student2_experiment_log.md`, complete trial CSVs and warnings; original log preserved |
+| Experiment log incl. negative results | Verified | `docs/haya/experiment_log.md`, complete trial CSVs and warnings; original log preserved |
 | 6-10 page technical report | Verified | [BankReach AI final joint technical report](BankReach_AI_Technical_Report.pdf): 10 pages; original results and figures, shared contribution statement, AI disclosure and rendered visual review |
-| Individual contribution and AI disclosure | Verified | `docs/individual_contributions.md`, `docs/student2_contributions.md` and final report; Aesha used ChatGPT, Haya used Codex |
-| Individual practical defense (20 marks) | Prepared; student assessment remains human | Arabic `docs/student2_defense_guide.md` and safe `student2_defense_exercises.py`; actual depth/feature-removal exercise executed without frozen/test changes |
+| Individual contribution and AI disclosure | Verified | `docs/individual_contributions.md`, `docs/haya/contributions.md` and final report; Aesha used ChatGPT, Haya used Codex |
+| Individual practical defense (20 marks) | Prepared; student assessment remains human | Arabic `docs/haya/defense_guide.md` and safe `student2_defense_exercises.py`; actual depth/feature-removal exercise executed without frozen/test changes |
 | Git history and review | Verified commits/push; review remains human | Existing feature branch, independent commits; no main commit, destructive Git command, force push or merge; draft PR delivery recorded in final handoff |
 
 Known limitations are scientific rather than hidden: modest positive-class recall,
@@ -51,4 +51,4 @@ Restricted AppTest runs stalled; running with normal host permissions passed all
 three AppTest tests. No test was skipped or weakened to obtain success. Final test
 evaluation was not repeated while diagnosing application tests.
 
-Final documentation note: this matrix records the earlier technical verification. The joint report supersedes the PDF draft, which remains in Git history with its source and generator. The final README and shared contribution statement are intentional documentation changes after the original-file integrity check; the recorded evidence and experiment outputs remain unchanged.
+Final documentation note: this matrix records the earlier technical verification. The joint report supersedes the PDF draft, which remains in Git history with its source and generator. The final README, shared contribution statement and documentation layout are intentional documentation changes after the original-file integrity check; the recorded evidence and experiment outputs remain unchanged.
