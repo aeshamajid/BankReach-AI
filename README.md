@@ -308,4 +308,24 @@ The original strict integrity report documents the pre-finalization snapshot (co
 
 ## Individual Contributions
 
-Individual responsibilities and completed tasks are documented in [Individual Contributions](docs/individual_contributions.md).
+### Aesha Odeh — Student 1
+
+- Project initialization, dataset acquisition, data analysis and preprocessing.
+- Baseline, KNN, Gaussian Naive Bayes and Decision Tree.
+- KNN implementation from scratch and verification.
+- Controlled experiments, hyperparameter tuning and model evaluation.
+- 28 automated tests and independent reproducibility verification.
+- Final joint technical report preparation and integration.
+- Review and integration of both students' implementations.
+- Final documentation organization and submission preparation.
+
+### Haya Abdat — Student 2
+
+- Random Forest, Logistic Regression and SVM.
+- Controlled experiments and integrated model comparison.
+- Error cost, threshold optimization and robustness analysis.
+- Final model evaluation and Streamlit application.
+- 34 additional automated tests.
+- Initial technical report draft and supporting documentation.
+
+See the detailed [Individual Contributions](docs/individual_contributions.md).
